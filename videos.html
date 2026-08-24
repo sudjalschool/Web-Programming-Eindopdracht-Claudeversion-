@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Promotional videos of SLLAAP Real Estate plus our favourite home tours and interior tips.">
+  <title>My Videos | SLLAAP Real Estate</title>
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Zonder JavaScript blijven de animatie-elementen gewoon zichtbaar -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+
+<!-- ============================= NAVIGATIEBALK =========================== -->
+<nav class="navbar navbar-expand-lg navbar-sllaap sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="images/logo.svg" alt="SLLAAP Real Estate logo">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="listings.html">Properties</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link active" href="videos.html">My Videos</a></li>
+        <li class="nav-item"><a class="nav-link" href="game.html">Game</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="resourceMenu" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">Resources</a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="resourceMenu">
+            <li><a class="dropdown-item" href="https://www.cbvs.sr/en/macro-economy/inflation-and-interest-rates/interest-rates" target="_blank" rel="noopener">Central Bank interest rates</a></li>
+            <li><a class="dropdown-item" href="https://www.funda.nl/" target="_blank" rel="noopener">Funda property portal</a></li>
+            <li><a class="dropdown-item" href="https://www.google.com/maps/place/Paramaribo" target="_blank" rel="noopener">Paramaribo on Google Maps</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="https://www.pexels.com/search/house/" target="_blank" rel="noopener">Free property photos</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex search-box" role="search">
+        <input class="form-control" type="search" placeholder="Search homes..." aria-label="Search">
+        <button class="btn btn-search" type="submit" aria-label="Search">&#128269;</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================ PAGINAHEADER =========================== -->
+<header class="page-header">
+  <div class="container">
+    <p class="breadcrumb-sllaap mb-2"><a href="index.html">Home</a> &nbsp;/&nbsp; My videos</p>
+    <h1 class="title-rule">My videos</h1>
+    <p class="mt-4">
+      Our own promotional clip, drone footage of Paramaribo and the home tours our agents
+      keep sending to each other.
+    </p>
+  </div>
+</header>
+
+<!-- ============================ EIGEN VIDEO ============================ -->
+<section class="section-tight pt-5">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-8">
+
+        <span class="eyebrow">Our own promo</span>
+        <h2 class="title-rule">SLLAAP in 20 seconds</h2>
+        <p class="mt-4 mb-4">
+          This clip is stored in the website folder itself (<code>video/sllaap-promo.mp4</code>),
+          so it also plays without an internet connection.
+        </p>
+
+        <div class="ratio ratio-16x9 map-frame anim anim-up">
+          <video controls preload="metadata" poster="images/video-poster.jpg">
+            <source src="video/sllaap-promo.mp4" type="video/mp4">
+            <source src="video/sllaap-promo.webm" type="video/webm">
+            Your browser does not support the video element.
+            <a href="video/sllaap-promo.mp4">Download the video</a> instead.
+          </video>
+        </div>
+
+        <!-- externe video's -->
+        <h2 class="title-rule mt-5 pt-3">Our favourites on YouTube</h2>
+        <p class="mt-3 mb-4">
+          Videos we watch ourselves for inspiration. Every link opens the original video on YouTube.
+        </p>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 anim anim-up">
+            <article class="video-card">
+              <div class="ratio ratio-16x9">
+                <iframe src="https://www.youtube-nocookie.com/embed/RPFBRnCMZE4"
+                        title="Paramaribo Suriname 4K drone footage"
+                        loading="lazy" allowfullscreen
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div>
+              <div class="card-body">
+                <h3 class="h6 mb-1">Paramaribo from the air (4K)</h3>
+                <p class="small mb-2">The city where we work, filmed with a drone.</p>
+                <a class="video-meta" href="https://www.youtube.com/watch?v=RPFBRnCMZE4" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 anim anim-up d-1">
+            <article class="video-card">
+              <div class="ratio ratio-16x9">
+                <iframe src="https://www.youtube-nocookie.com/embed/YZ5g4pJ_-Lg"
+                        title="Architectural masterpiece luxury home tour"
+                        loading="lazy" allowfullscreen
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div>
+              <div class="card-body">
+                <h3 class="h6 mb-1">Architectural masterpiece</h3>
+                <p class="small mb-2">How a cinematic property video should look.</p>
+                <a class="video-meta" href="https://www.youtube.com/watch?v=YZ5g4pJ_-Lg" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 anim anim-up d-2">
+            <article class="video-card">
+              <div class="ratio ratio-16x9">
+                <iframe src="https://www.youtube-nocookie.com/embed/wsQBs_QRexA"
+                        title="Luxury house tour cinematic real estate video"
+                        loading="lazy" allowfullscreen
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div>
+              <div class="card-body">
+                <h3 class="h6 mb-1">Luxury house tour</h3>
+                <p class="small mb-2">Camera work we would love to copy for our own villas.</p>
+                <a class="video-meta" href="https://www.youtube.com/watch?v=wsQBs_QRexA" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 anim anim-up d-3">
+            <article class="video-card">
+              <div class="ratio ratio-16x9">
+                <iframe src="https://www.youtube-nocookie.com/embed/lwLzONw3hq8"
+                        title="12 interior design tips for small homes and apartments"
+                        loading="lazy" allowfullscreen
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div>
+              <div class="card-body">
+                <h3 class="h6 mb-1">12 tips for small homes</h3>
+                <p class="small mb-2">Advice we pass on to buyers of a starter apartment.</p>
+                <a class="video-meta" href="https://www.youtube.com/watch?v=lwLzONw3hq8" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 anim anim-up d-4">
+            <article class="video-card">
+              <div class="ratio ratio-16x9">
+                <iframe src="https://www.youtube-nocookie.com/embed/BNHhxigCyso"
+                        title="How to stage your home like a pro"
+                        loading="lazy" allowfullscreen
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div>
+              <div class="card-body">
+                <h3 class="h6 mb-1">Staging your home like a pro</h3>
+                <p class="small mb-2">Selling faster starts with a well presented living room.</p>
+                <a class="video-meta" href="https://www.youtube.com/watch?v=BNHhxigCyso" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 anim anim-up d-5">
+            <article class="video-card">
+              <div class="ratio ratio-16x9">
+                <iframe src="https://www.youtube-nocookie.com/embed/iID6P9H7Tm8"
+                        title="Luxury property tour of a modern home filmed in 4K"
+                        loading="lazy" allowfullscreen
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe>
+              </div>
+              <div class="card-body">
+                <h3 class="h6 mb-1">Modern home in 4K</h3>
+                <p class="small mb-2">Light, space and glass &mdash; exactly what our clients ask for.</p>
+                <a class="video-meta" href="https://www.youtube.com/watch?v=iID6P9H7Tm8" target="_blank" rel="noopener">Watch on YouTube &rarr;</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <p class="small text-muted mt-4">
+          The YouTube videos belong to their original creators; we only embed them here as
+          inspiration.
+        </p>
+      </div>
+
+      <!-- Zijmenu met externe links -->
+      <aside class="col-lg-4">
+        <div class="side-menu anim anim-right">
+          <h4>Handy links</h4>
+          <p class="side-sub">External websites we use ourselves</p>
+          <ul>
+            <li>
+              <a class="side-link" href="https://www.cbvs.sr/en/macro-economy/inflation-and-interest-rates/interest-rates" target="_blank" rel="noopener">
+                <span class="ico">%</span> Central Bank of Suriname &mdash; interest rates
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://www.funda.nl/" target="_blank" rel="noopener">
+                <span class="ico">&#8962;</span> Funda &mdash; property portal
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://www.youtube.com/results?search_query=luxury+home+tour" target="_blank" rel="noopener">
+                <span class="ico">&#9654;</span> More home tours on YouTube
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://www.pexels.com/search/videos/house/" target="_blank" rel="noopener">
+                <span class="ico">&#128247;</span> Pexels &mdash; free stock video
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://getbootstrap.com/docs/5.3/" target="_blank" rel="noopener">
+                <span class="ico">B</span> Bootstrap 5 documentation
+              </a>
+            </li>
+          </ul>
+          <p class="external-note">These links open in a new tab on an external website.</p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FOOTER =============================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-logo mb-3"><img src="images/logo.svg" alt="SLLAAP Real Estate logo"></div>
+        <p>Your home, our promise. SLLAAP Real Estate sells, rents and manages property in Paramaribo and the surrounding districts.</p>
+        <div class="mt-3">
+          <a href="https://www.facebook.com/" class="social-dot" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/" class="social-dot" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+          <a href="https://www.linkedin.com/" class="social-dot" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h5>Visit us</h5>
+        <address>
+          SLLAAP Real Estate N.V.<br>
+          Henck Arronstraat 128<br>
+          Paramaribo, Suriname
+        </address>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h5>Contact</h5>
+        <p class="mb-1"><a href="tel:+597470123">+597 470 123</a></p>
+        <p class="mb-1"><a href="mailto:info@sllaap.sr">info@sllaap.sr</a></p>
+        <p class="mb-0">Mon&ndash;Fri 08:00&ndash;17:00</p>
+      </div>
+      <div class="col-lg-3">
+        <h5>Pages</h5>
+        <p class="mb-1"><a href="index.html">Home</a> &middot; <a href="listings.html">Properties</a></p>
+        <p class="mb-1"><a href="about.html">About us</a> &middot; <a href="videos.html">My videos</a></p>
+        <p class="mb-0"><a href="game.html">Game</a> &middot; <a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between">
+      <span>&copy; <span class="js-year">2026</span> SLLAAP Real Estate N.V. &mdash; Group 26, Web Programming 1</span>
+      <span><a href="#">Privacy statement</a> &middot; <a href="#">Terms &amp; conditions</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

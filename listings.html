@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="All homes currently for sale and for rent at SLLAAP Real Estate in Paramaribo.">
+  <title>Properties | SLLAAP Real Estate</title>
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Zonder JavaScript blijven de animatie-elementen gewoon zichtbaar -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+
+<!-- ============================= NAVIGATIEBALK =========================== -->
+<nav class="navbar navbar-expand-lg navbar-sllaap sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="images/logo.svg" alt="SLLAAP Real Estate logo">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="listings.html">Properties</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="videos.html">My Videos</a></li>
+        <li class="nav-item"><a class="nav-link" href="game.html">Game</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="resourceMenu" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">Resources</a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="resourceMenu">
+            <li><a class="dropdown-item" href="https://www.cbvs.sr/en/macro-economy/inflation-and-interest-rates/interest-rates" target="_blank" rel="noopener">Central Bank interest rates</a></li>
+            <li><a class="dropdown-item" href="https://www.funda.nl/" target="_blank" rel="noopener">Funda property portal</a></li>
+            <li><a class="dropdown-item" href="https://www.google.com/maps/place/Paramaribo" target="_blank" rel="noopener">Paramaribo on Google Maps</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="https://www.pexels.com/search/house/" target="_blank" rel="noopener">Free property photos</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex search-box" role="search">
+        <input class="form-control" type="search" placeholder="Search homes..." aria-label="Search">
+        <button class="btn btn-search" type="submit" aria-label="Search">&#128269;</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================ PAGINAHEADER =========================== -->
+<header class="page-header">
+  <div class="container">
+    <p class="breadcrumb-sllaap mb-2"><a href="index.html">Home</a> &nbsp;/&nbsp; Properties</p>
+    <h1 class="title-rule">Our properties</h1>
+    <p class="mt-4">
+      Six homes from our current portfolio in and around Paramaribo. All photos have the same
+      size and the same golden border, and they slide into view while you scroll.
+    </p>
+  </div>
+</header>
+
+<!-- ============================= AANBOD ================================ -->
+<section class="section">
+  <div class="container">
+    <div class="row g-5">
+
+      <div class="col-lg-8">
+
+        <!-- filterbalk (uiterlijk, niet functioneel) -->
+        <div class="d-flex flex-wrap gap-2 mb-4">
+          <span class="badge rounded-pill text-bg-dark px-3 py-2">All</span>
+          <span class="badge rounded-pill text-bg-light px-3 py-2">For sale</span>
+          <span class="badge rounded-pill text-bg-light px-3 py-2">For rent</span>
+          <span class="badge rounded-pill text-bg-light px-3 py-2">New build</span>
+        </div>
+
+        <div class="row g-4">
+
+          <div class="col-md-6 anim anim-left">
+            <article class="property-card">
+              <div class="card-media">
+                <span class="badge-tag">For sale</span>
+                <img src="images/prop-villa-day.svg" class="photo-frame" alt="Modern villa with a pool in Paramaribo North">
+                <span class="badge-price">SRD 2.450.000</span>
+              </div>
+              <div class="card-body">
+                <h3 class="h5">Villa Waterkant 14</h3>
+                <p class="small mb-0">Paramaribo North &mdash; detached villa with a pool, guest house and a mango garden.</p>
+                <ul class="property-specs">
+                  <li>4 bedrooms</li><li>3 bathrooms</li><li>310 m&sup2;</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 anim anim-left d-1">
+            <article class="property-card">
+              <div class="card-media">
+                <span class="badge-tag">For rent</span>
+                <img src="images/prop-city-day.svg" class="photo-frame" alt="Apartment in a modern tower in the city centre">
+                <span class="badge-price">SRD 9.500 / month</span>
+              </div>
+              <div class="card-body">
+                <h3 class="h5">Skyline Apartment 8B</h3>
+                <p class="small mb-0">City centre &mdash; furnished two-bedroom apartment on the eighth floor with a balcony.</p>
+                <ul class="property-specs">
+                  <li>2 bedrooms</li><li>1 bathroom</li><li>95 m&sup2;</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 anim anim-left d-2">
+            <article class="property-card">
+              <div class="card-media">
+                <span class="badge-tag">Monument</span>
+                <img src="images/prop-colonial-day.svg" class="photo-frame" alt="Colonial wooden house in the historic centre">
+                <span class="badge-price">SRD 1.890.000</span>
+              </div>
+              <div class="card-body">
+                <h3 class="h5">Gravenstraat 41</h3>
+                <p class="small mb-0">Historic inner city &mdash; listed wooden house, fully restored in 2022.</p>
+                <ul class="property-specs">
+                  <li>5 bedrooms</li><li>2 bathrooms</li><li>240 m&sup2;</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 anim anim-left d-3">
+            <article class="property-card">
+              <div class="card-media">
+                <span class="badge-tag">Investment</span>
+                <img src="images/prop-beach-golden.svg" class="photo-frame" alt="Holiday home on stilts at the water at sunset">
+                <span class="badge-price">SRD 1.250.000</span>
+              </div>
+              <div class="card-body">
+                <h3 class="h5">Riverside Lodge</h3>
+                <p class="small mb-0">Commewijne &mdash; holiday home on the water with its own jetty and rental history.</p>
+                <ul class="property-specs">
+                  <li>3 bedrooms</li><li>2 bathrooms</li><li>140 m&sup2;</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 anim anim-left d-4">
+            <article class="property-card">
+              <div class="card-media">
+                <span class="badge-tag">New build</span>
+                <img src="images/prop-city-golden.svg" class="photo-frame" alt="New build apartment complex at golden hour">
+                <span class="badge-price">from SRD 780.000</span>
+              </div>
+              <div class="card-body">
+                <h3 class="h5">Zorg en Hoop Residences</h3>
+                <p class="small mb-0">24 new build apartments, delivery in phases from the end of next year.</p>
+                <ul class="property-specs">
+                  <li>1&ndash;3 bedrooms</li><li>1 bathroom</li><li>from 62 m&sup2;</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 anim anim-left d-5">
+            <article class="property-card">
+              <div class="card-media">
+                <span class="badge-tag">For sale</span>
+                <img src="images/prop-villa-night.svg" class="photo-frame" alt="Villa lit up in the evening with a pool">
+                <span class="badge-price">SRD 3.100.000</span>
+              </div>
+              <div class="card-body">
+                <h3 class="h5">Villa Palmentuin</h3>
+                <p class="small mb-0">Near the Palmentuin &mdash; architect-designed home with a pool house and solar panels.</p>
+                <ul class="property-specs">
+                  <li>5 bedrooms</li><li>4 bathrooms</li><li>380 m&sup2;</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="contact.html" class="btn btn-gold">Book a viewing</a>
+        </div>
+      </div>
+
+      <!-- Zijmenu met externe links (staat op elke pagina) -->
+      <aside class="col-lg-4">
+        <div class="side-menu anim anim-right">
+          <h4>Handy links</h4>
+          <p class="side-sub">External websites we use ourselves</p>
+          <ul>
+            <li>
+              <a class="side-link" href="https://www.cbvs.sr/en/macro-economy/inflation-and-interest-rates/interest-rates" target="_blank" rel="noopener">
+                <span class="ico">%</span> Central Bank of Suriname &mdash; interest rates
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://www.funda.nl/" target="_blank" rel="noopener">
+                <span class="ico">&#8962;</span> Funda &mdash; property portal
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://www.google.com/maps/place/Paramaribo" target="_blank" rel="noopener">
+                <span class="ico">&#9906;</span> Paramaribo on Google Maps
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://www.pexels.com/search/house/" target="_blank" rel="noopener">
+                <span class="ico">&#128247;</span> Pexels &mdash; free property photos
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://getbootstrap.com/docs/5.3/" target="_blank" rel="noopener">
+                <span class="ico">B</span> Bootstrap 5 documentation
+              </a>
+            </li>
+          </ul>
+          <p class="external-note">These links open in a new tab on an external website.</p>
+        </div>
+
+        <div class="info-tile mt-4 anim anim-right d-1">
+          <h3 class="h6">Not found what you are looking for?</h3>
+          <p class="small mb-3">Tell us what you are searching for and we will call you as soon as something matching comes in.</p>
+          <a href="contact.html" class="btn btn-gold btn-sm">Create a search profile</a>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FOOTER =============================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-logo mb-3"><img src="images/logo.svg" alt="SLLAAP Real Estate logo"></div>
+        <p>Your home, our promise. SLLAAP Real Estate sells, rents and manages property in Paramaribo and the surrounding districts.</p>
+        <div class="mt-3">
+          <a href="https://www.facebook.com/" class="social-dot" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/" class="social-dot" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+          <a href="https://www.linkedin.com/" class="social-dot" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h5>Visit us</h5>
+        <address>
+          SLLAAP Real Estate N.V.<br>
+          Henck Arronstraat 128<br>
+          Paramaribo, Suriname
+        </address>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h5>Contact</h5>
+        <p class="mb-1"><a href="tel:+597470123">+597 470 123</a></p>
+        <p class="mb-1"><a href="mailto:info@sllaap.sr">info@sllaap.sr</a></p>
+        <p class="mb-0">Mon&ndash;Fri 08:00&ndash;17:00</p>
+      </div>
+      <div class="col-lg-3">
+        <h5>Pages</h5>
+        <p class="mb-1"><a href="index.html">Home</a> &middot; <a href="listings.html">Properties</a></p>
+        <p class="mb-1"><a href="about.html">About us</a> &middot; <a href="videos.html">My videos</a></p>
+        <p class="mb-0"><a href="game.html">Game</a> &middot; <a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between">
+      <span>&copy; <span class="js-year">2026</span> SLLAAP Real Estate N.V. &mdash; Group 26, Web Programming 1</span>
+      <span><a href="#">Privacy statement</a> &middot; <a href="#">Terms &amp; conditions</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SLLAAP Real Estate - buy, sell and rent premium homes in Paramaribo, Suriname.">
+  <meta name="author" content="Group 26 - Web Programming 1">
+  <!-- Paginatitel die in de browser-tab verschijnt -->
+  <title>SLLAAP Real Estate | Welcome home in Paramaribo</title>
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 (lokaal, werkt ook zonder internet) -->
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <!-- Eigen stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Zonder JavaScript blijven de animatie-elementen gewoon zichtbaar -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+
+<!-- ============================= NAVIGATIEBALK =========================== -->
+<!-- Op de welkomstpagina is de balk transparant en ligt hij over de
+     carrousel heen. Op alle andere pagina's is hij donkerblauw. -->
+<nav class="navbar navbar-expand-lg navbar-sllaap navbar-transparent">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="images/logo.svg" alt="SLLAAP Real Estate logo">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+            aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="listings.html">Properties</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="videos.html">My Videos</a></li>
+        <li class="nav-item"><a class="nav-link" href="game.html">Game</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        <!-- Drop-downlijst in de navigatiebalk (externe links) -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="resourceMenu" role="button"
+             data-bs-toggle="dropdown" aria-expanded="false">Resources</a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="resourceMenu">
+            <li><a class="dropdown-item" href="https://www.cbvs.sr/en/macro-economy/inflation-and-interest-rates/interest-rates" target="_blank" rel="noopener">Central Bank interest rates</a></li>
+            <li><a class="dropdown-item" href="https://www.funda.nl/" target="_blank" rel="noopener">Funda property portal</a></li>
+            <li><a class="dropdown-item" href="https://www.google.com/maps/place/Paramaribo" target="_blank" rel="noopener">Paramaribo on Google Maps</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="https://www.pexels.com/search/house/" target="_blank" rel="noopener">Free property photos</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <!-- Zoekknop rechtsboven (alleen uiterlijk) -->
+      <form class="d-flex search-box" role="search">
+        <input class="form-control" type="search" placeholder="Search homes..." aria-label="Search">
+        <button class="btn btn-search" type="submit" aria-label="Search">&#128269;</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- ====================== CARROUSEL MET VIER FOTO'S ===================== -->
+<!-- Elke foto is klikbaar en gaat naar de bijbehorende pagina -->
+<header id="hero">
+  <div id="heroCarousel" class="carousel slide carousel-fade hero-carousel" data-bs-ride="carousel" data-bs-interval="5000">
+
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1: properties"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2: about us"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3: videos"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Slide 4: game"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -> Properties -->
+      <div class="carousel-item active">
+        <img src="images/hero-villa.svg" alt="Modern villa with swimming pool at sunset">
+        <a class="slide-link" href="listings.html" aria-label="Go to our properties"></a>
+        <div class="carousel-caption">
+          <span class="eyebrow">Slide 1 &mdash; click for our properties</span>
+          <h2>Find the home<br>you never want to leave</h2>
+          <p>Villas, apartments and land in and around Paramaribo, hand-picked by our agents.</p>
+          <span class="btn btn-gold">View properties &rarr;</span>
+        </div>
+      </div>
+
+      <!-- Slide 2 -> About Us -->
+      <div class="carousel-item">
+        <img src="images/hero-colonial.svg" alt="Colonial wooden house in the historic centre of Paramaribo">
+        <a class="slide-link" href="about.html" aria-label="Go to the about us page"></a>
+        <div class="carousel-caption">
+          <span class="eyebrow">Slide 2 &mdash; click to meet the team</span>
+          <h2>Twelve years<br>on Surinamese soil</h2>
+          <p>Who we are, what we believe in and where you can find our office in the city centre.</p>
+          <span class="btn btn-gold">About SLLAAP &rarr;</span>
+        </div>
+      </div>
+
+      <!-- Slide 3 -> My Videos -->
+      <div class="carousel-item">
+        <img src="images/hero-beach.svg" alt="Beach house on stilts along the water">
+        <a class="slide-link" href="videos.html" aria-label="Go to the videos page"></a>
+        <div class="carousel-caption">
+          <span class="eyebrow">Slide 3 &mdash; click to watch our videos</span>
+          <h2>Walk through<br>every home first</h2>
+          <p>Promotional clips, drone footage of Paramaribo and interior tips from our agents.</p>
+          <span class="btn btn-gold">Watch videos &rarr;</span>
+        </div>
+      </div>
+
+      <!-- Slide 4 -> Game -->
+      <div class="carousel-item">
+        <img src="images/hero-city.svg" alt="City skyline with apartment towers at night">
+        <a class="slide-link" href="game.html" aria-label="Go to the game page"></a>
+        <div class="carousel-caption">
+          <span class="eyebrow">Slide 4 &mdash; click to play our game</span>
+          <h2>Collect the houses,<br>beat your record</h2>
+          <p>Take a break with SLLAAP Snake &mdash; our own JavaScript game right in the browser.</p>
+          <span class="btn btn-gold">Play the game &rarr;</span>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span>
+    </button>
+
+    <a href="#welcome" class="scroll-hint">Scroll down</a>
+  </div>
+</header>
+
+<!-- ============================ WELKOMSTTEKST ========================== -->
+<section id="welcome" class="section bg-cream">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-7 anim anim-left">
+        <span class="eyebrow">Welcome to SLLAAP Real Estate</span>
+        <!-- Eerste (primaire) H1 van de homepagina -->
+        <h1 class="title-rule">Sleep well. You bought it with SLLAAP.</h1>
+        <p class="mt-4">
+          SLLAAP Real Estate has been selling, renting and managing homes in Paramaribo and the
+          surrounding districts since 2013. From a starter apartment at Zorg en Hoop to a villa
+          on the bank of the Suriname River &mdash; our agents know every neighbourhood, every price
+          and every notary in town.
+        </p>
+        <p>
+          We guide you from the very first viewing to the key handover: valuation, mortgage advice,
+          the transfer at the notary and, if you wish, the rental management afterwards. No small
+          print, no surprises &mdash; just a clear price and an agent who picks up the phone.
+        </p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="listings.html" class="btn btn-gold">Browse our properties</a>
+          <a href="contact.html" class="btn btn-outline-dark">Book a free valuation</a>
+        </div>
+      </div>
+
+      <div class="col-lg-5 anim anim-right d-1">
+        <img src="images/interior.svg" class="photo-frame" style="height:380px"
+             alt="Bright modern living room with a large window and a view of the garden">
+      </div>
+    </div>
+
+    <!-- kerncijfers -->
+    <div class="row text-center mt-5 pt-4 g-4">
+      <div class="col-6 col-lg-3 anim anim-up"><div class="stat-number" data-count="640" data-suffix="+">0</div><div class="stat-label">Homes sold</div></div>
+      <div class="col-6 col-lg-3 anim anim-up d-1"><div class="stat-number" data-count="12" data-suffix="">0</div><div class="stat-label">Years experience</div></div>
+      <div class="col-6 col-lg-3 anim anim-up d-2"><div class="stat-number" data-count="98" data-suffix="%">0</div><div class="stat-label">Happy clients</div></div>
+      <div class="col-6 col-lg-3 anim anim-up d-3"><div class="stat-number" data-count="9" data-suffix="">0</div><div class="stat-label">Agents on the road</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOTO'S + ZIJMENU MET EXTERNE LINKS ================ -->
+<section class="section-tight">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- linkerkolom: foto's van onze diensten/woningen -->
+      <div class="col-lg-8">
+        <!-- Tweede H1 op een subsectie van de homepagina -->
+        <h1 class="title-rule">This is what we do every day</h1>
+        <p class="mt-4 mb-5">
+          Buying, selling, renting and managing. Below is a selection of the homes and services
+          that our team is working on right now. All photos slide in from the left while the page
+          is loading &mdash; and every photo has exactly the same size and border.
+        </p>
+
+        <div class="row g-4">
+          <div class="col-sm-6 anim anim-left">
+            <img src="images/prop-villa-day.svg" class="photo-frame" alt="Modern family villa with a pool in Paramaribo North">
+            <h3 class="h5 mt-3">Selling your home</h3>
+            <p class="small mb-0">Free valuation, professional photos and a listing on all major portals.</p>
+          </div>
+          <div class="col-sm-6 anim anim-left d-1">
+            <img src="images/prop-city-day.svg" class="photo-frame" alt="Apartment tower in the centre of Paramaribo">
+            <h3 class="h5 mt-3">Renting out</h3>
+            <p class="small mb-0">Tenant screening, contracts and monthly rent collection &mdash; we handle it.</p>
+          </div>
+          <div class="col-sm-6 anim anim-left d-2">
+            <img src="images/prop-colonial-day.svg" class="photo-frame" alt="Historic colonial wooden house in the city centre">
+            <h3 class="h5 mt-3">Monuments &amp; renovation</h3>
+            <p class="small mb-0">Specialised advice on the wooden monuments in the historic inner city.</p>
+          </div>
+          <div class="col-sm-6 anim anim-left d-3">
+            <img src="images/prop-beach-golden.svg" class="photo-frame" alt="Holiday home on the water at sunset">
+            <h3 class="h5 mt-3">Holiday &amp; investment</h3>
+            <p class="small mb-0">Second homes at the water with a solid rental return.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- rechterkolom: zijmenu met externe links -->
+      <aside class="col-lg-4">
+        <div class="side-menu anim anim-right">
+          <h4>Handy links</h4>
+          <p class="side-sub">External websites we use ourselves</p>
+          <ul>
+            <li>
+              <a class="side-link" href="https://www.cbvs.sr/en/macro-economy/inflation-and-interest-rates/interest-rates" target="_blank" rel="noopener">
+                <span class="ico">%</span> Central Bank of Suriname &mdash; interest rates
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://www.funda.nl/" target="_blank" rel="noopener">
+                <span class="ico">&#8962;</span> Funda &mdash; property portal
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://www.google.com/maps/place/Paramaribo" target="_blank" rel="noopener">
+                <span class="ico">&#9906;</span> Paramaribo on Google Maps
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://www.pexels.com/search/house/" target="_blank" rel="noopener">
+                <span class="ico">&#128247;</span> Pexels &mdash; free property photos
+              </a>
+            </li>
+            <li>
+              <a class="side-link" href="https://getbootstrap.com/docs/5.3/" target="_blank" rel="noopener">
+                <span class="ico">B</span> Bootstrap 5 documentation
+              </a>
+            </li>
+          </ul>
+          <p class="external-note">These links open in a new tab on an external website.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== OPROEP =============================== -->
+<section class="section bg-navy">
+  <div class="container text-center">
+    <span class="eyebrow">Ready when you are</span>
+    <h2 class="title-rule text-center">Shall we look for your new home together?</h2>
+    <p class="mx-auto mt-4" style="max-width:620px">
+      Leave your details and one of our agents will call you within 24 hours &mdash; free of charge
+      and without any obligation.
+    </p>
+    <a href="contact.html" class="btn btn-gold mt-3">Contact an agent</a>
+  </div>
+</section>
+
+<!-- ============================== FOOTER =============================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-logo mb-3"><img src="images/logo.svg" alt="SLLAAP Real Estate logo"></div>
+        <p>Your home, our promise. SLLAAP Real Estate sells, rents and manages property in Paramaribo and the surrounding districts.</p>
+        <div class="mt-3">
+          <a href="https://www.facebook.com/" class="social-dot" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/" class="social-dot" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+          <a href="https://www.linkedin.com/" class="social-dot" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+
+      <div class="col-6 col-lg-3">
+        <h5>Visit us</h5>
+        <address>
+          SLLAAP Real Estate N.V.<br>
+          Henck Arronstraat 128<br>
+          Paramaribo, Suriname
+        </address>
+      </div>
+
+      <div class="col-6 col-lg-2">
+        <h5>Contact</h5>
+        <p class="mb-1"><a href="tel:+597470123">+597 470 123</a></p>
+        <p class="mb-1"><a href="mailto:info@sllaap.sr">info@sllaap.sr</a></p>
+        <p class="mb-0">Mon&ndash;Fri 08:00&ndash;17:00</p>
+      </div>
+
+      <div class="col-lg-3">
+        <h5>Pages</h5>
+        <p class="mb-1"><a href="index.html">Home</a> &middot; <a href="listings.html">Properties</a></p>
+        <p class="mb-1"><a href="about.html">About us</a> &middot; <a href="videos.html">My videos</a></p>
+        <p class="mb-0"><a href="game.html">Game</a> &middot; <a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom d-flex flex-wrap justify-content-between">
+      <span>&copy; <span class="js-year">2026</span> SLLAAP Real Estate N.V. &mdash; Group 26, Web Programming 1</span>
+      <span><a href="#">Privacy statement</a> &middot; <a href="#">Terms &amp; conditions</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+<!-- Bootstrap JavaScript (bundle, inclusief Popper) -->
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
